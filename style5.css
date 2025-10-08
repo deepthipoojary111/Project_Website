@@ -1,0 +1,296 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#header {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 0 40px;  }
+
+ #logo {
+    margin: 20px 0;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-evenly; 
+    gap: 40px;
+    font-size: 20px;
+    
+}
+.index{
+    margin: 30px;
+    text-decoration: none;
+    color: black;
+
+}
+#navbar nav a:hover{
+    color: pink;
+}
+
+button{
+    background-color: rgb(233, 50, 81);
+    color: white;
+    border-radius: 50px;
+    padding: 10px;
+    width: 150px;
+    height: 50px;
+    ;
+}
+#menu-icon {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+#service{
+    height: 400px;
+    width: 100%;
+    /* border: 1px solid; */
+    padding: 150px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 50px 0;}
+
+#service h1{
+    font-size: 55px;
+    font-weight:900;
+}
+
+#service p{
+    color: rgb(243, 102, 126);
+    
+}
+
+#Contact-form{
+    width: 100%;
+    /* border: 1px solid; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form{
+    width: 47%;
+    /* border: 1px solid pink; */
+}
+
+.form h2{
+    font-size: 30px;
+    font-weight: 900;
+    padding: 20px;
+}
+
+.form p{
+    padding: 10px;
+    color: grey;
+}
+
+.form form{
+    padding: 10px;
+    line-height: 50px;
+    text-align: justify;
+    font-size: 20px;
+
+}
+
+.form input, textarea{
+    width: 100%;
+    height: 450x;
+    padding: 10px;
+    border-radius: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#location{
+    width: 100%;
+    border: 1px solid;
+}
+
+#loc-head{
+    width: 100%;
+     /* border: 1px solid; */
+     text-align: center;
+     padding: 20px;
+     font-family: Arial, Helvetica, sans-serif;
+     font-size: 25px;
+     
+}
+
+#loc-head h2{
+    font-weight: 900;
+    color: rgb(54, 49, 49);
+}
+
+#loc-day{
+   width: 100%;
+     /* border: 1px solid; */
+     
+     display:flex;
+     flex-wrap: nowrap; 
+     justify-content: center;
+}
+
+
+.loc-time{
+    width: 47%;
+    /* border: 1px solid #ccc; */
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 4px rgba(0,0,0.2);
+    margin: 30px ;
+    
+}
+
+.loc-time p{
+    line-height: 45px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.loc-time img{
+    border-radius: 20px;
+    width: 100%;
+}
+
+#footer{
+    height: 400px;
+    width: 100%;
+    /* border: 1px solid; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.footer-head{
+    width: 30%;
+    /* border: 1px solid pink; */
+    margin: 20px;
+}
+
+.footer-head p{
+   margin: 15px;
+}
+
+.footer-head h3{
+    text-align: center;
+    font-weight: 800;
+    margin: 15px;
+}
+
+.footer-head li {
+    line-height: 30px;
+    text-align: center;
+    
+}
+
+.footer-head ul  li a {
+  text-decoration: none;
+  color: #f16e6e;
+  font-size: 14px;
+  
+}
+ .footer-contact{
+    text-align: left !important;
+    padding: 0 0 0 30px;
+ }
+
+ /* MOBILE VIEW */
+@media (max-width: 768px) {
+
+  /* HEADER */
+  #header {
+    padding: 10px 20px;
+  }
+
+  #navbar {
+    display: none; /* hide menu by default */
+    flex-direction: column;
+    background: #fff;
+    width: 100%;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    padding: 20px 0;
+    text-align: center;
+    gap: 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  }
+
+  #navbar.active {
+    display: flex; /* show menu when active */
+  }
+
+  #menu-icon {
+    display: block; /* show hamburger icon */
+  }
+
+  /* SERVICE */
+  #service {
+    padding: 50px 20px;
+    height: auto;
+    margin: 30px 0;
+  }
+
+  #service h1 {
+    font-size: 32px;
+  }
+
+  /* CONTACT FORM */
+  #Contact-form {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .form {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .form form {
+    font-size: 18px;
+    line-height: 40px;
+  }
+
+  .form input,
+  .form textarea {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  /* LOCATION */
+  #loc-day {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .loc-time {
+    width: 90%;
+    margin: 15px 0;
+  }
+
+  /* FOOTER */
+  #footer {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 20px;
+  }
+
+  .footer-head {
+    width: 100%;
+    margin: 10px 0;
+    text-align: center;
+  }
+
+  .footer-contact {
+    padding-left: 0 !important;
+    text-align: center !important;
+  }
+}

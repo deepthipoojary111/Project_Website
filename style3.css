@@ -1,0 +1,279 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+#header {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 0 40px;  }
+
+ #logo {
+    margin: 20px 0;
+}
+
+#navbar {
+    display: flex;
+    justify-content: space-evenly; 
+    gap: 40px;
+    font-size: 20px;
+    
+}
+
+.index{
+    margin: 30px;
+    text-decoration: none;
+    color: black;
+
+}
+
+#navbar nav a:hover{
+    color: pink;
+}
+
+button{
+    background-color: rgb(233, 50, 81);
+    color: white;
+    border-radius: 50px;
+    padding: 10px;
+    width: 150px;
+    height: 50px;
+    ;
+}
+#menu-icon {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+#service{
+    height: 400px;
+    width: 100%;
+    /* border: 1px solid; */
+    padding: 150px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 50px 0;
+
+}
+
+#service h1{
+    font-size: 55px;
+    font-weight:900;
+}
+
+#service p{
+    color: rgb(243, 102, 126);
+    
+}
+
+#variant{
+    /* border: 1px solid; */
+    margin: 10px 0 0 0;
+}
+
+#variant h2{
+    text-align: center;
+    font-weight: 500px;
+    margin: 10px;
+    font-size: 50px;
+}
+
+#variant-parent{
+    display: flex;
+      flex-wrap: nowrap;
+      width: 100%;
+      justify-content: center;
+}
+
+.variant-item{
+    width: 24%;
+    background: #f2e6fa;
+    /* border: 1px solid; */
+    justify-content: space-between;
+    height:170px;
+    border-radius: 50px;
+    text-align: center;
+    margin: 10px;
+    padding:30px;
+}
+ .icon{
+    width: 40px;
+    height: 40px;
+ }
+
+ #innovate{
+    width: 100%;
+    /* border: 1px solid; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-items: center;
+
+ }
+
+ .innovate-1{
+    width: 47%;
+    /* border: 1px solid; */
+     margin: 30px 0 0 0;
+ }
+
+
+ .innovate-1 h2{
+    font-size: 60px;
+    text-align: left;
+    /* margin: 30px 0 0 0; */
+ }
+
+ .innovate-1 p{
+    margin: 10px;
+    color: grey;
+ }
+
+ #testimonial{
+    width: 100%;
+    /* border: 1px solid; */
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 10px;
+    
+
+ }
+
+  #testimonial div h2 {
+    font-size: 40px;
+    margin: 20px;
+  }
+
+  #test{
+    width: 100%;
+    /* border: 1px solid; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-top: 10px;
+  }
+
+  .review{
+    width: 30%;
+    /* border: 1px solid green; */
+    padding: 10px;
+  }
+
+  
+   #footer{
+    height: 400px;
+    width: 100%;
+    /* border: 1px solid; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.footer-head{
+    width: 30%;
+    /* border: 1px solid pink; */
+    margin: 20px;
+}
+
+.footer-head p{
+   margin: 15px;
+}
+
+.footer-head h3{
+    text-align: center;
+    font-weight: 800;
+    margin: 15px;
+}
+
+.footer-head li {
+    line-height: 30px;
+    text-align: center;
+    
+}
+
+.footer-head ul  li a {
+  text-decoration: none;
+  color: #f16e6e;
+  font-size: 14px;
+  
+}
+ .footer-contact{
+    text-align: left !important;
+    padding: 0 0 0 30px;
+ }
+
+ /* ================= MOBILE VIEW ================= */
+@media (max-width: 768px) {
+
+  /* Header */
+  #header {
+    padding: 0 20px;
+  }
+
+  #navbar {
+    display: none; 
+    flex-direction: column;
+    gap: 20px;
+    background: #fff;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  }
+
+  #menu-icon {
+    display: block; 
+  }
+
+  /* Service */
+  #service {
+    padding: 50px 20px;
+  }
+
+  #service h1 {
+    font-size: 35px;
+  }
+
+  
+  #variant-parent {
+    flex-wrap: wrap;
+  }
+
+  .variant-item {
+    width: 80%;   
+    margin: 10px auto;
+    height: auto;
+  }
+
+  /* Innovate section */
+  .innovate-1 {
+    width: 100%;
+    margin: 20px 0;
+  }
+
+  .innovate-1 h2 {
+    font-size: 35px;
+    text-align: center;
+  }
+
+  /* Testimonial */
+  .review {
+    width: 90%;  
+    margin: 10px auto;
+  }
+
+  /* Footer */
+  .footer-head {
+    width: 100%; 
+    text-align: center;
+  }
+}
+
